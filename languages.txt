@@ -1,0 +1,193 @@
+# DiskPart Studio translations (UTF-8 text file).
+# Format:  English text|es|fr|de|pt|ru|zh
+# The app picks the column that matches your Windows display language.
+# To force a language, put its code (for example es) in a file named lang.txt next to the script.
+# To add a language: add its code to the @lang line and add a translation at the end of every row.
+# Empty or missing cells fall back to English. Keep placeholders like {0} and {1} unchanged.
+@lang|es|fr|de|pt|ru|zh
+Drag to move, double-click or F11 to maximize|Arrastra para mover, doble clic o F11 para maximizar|Glisser pour déplacer, double-clic ou F11 pour agrandir|Ziehen zum Verschieben, Doppelklick oder F11 zum Maximieren|Arraste para mover, clique duas vezes ou F11 para maximizar|Перетащите для перемещения, двойной щелчок или F11 — развернуть|拖动可移动窗口，双击或按 F11 最大化
+Refresh disks|Actualizar discos|Actualiser les disques|Datenträger aktualisieren|Atualizar discos|Обновить диски|刷新磁盘
+Refreshing...|Actualizando...|Actualisation...|Aktualisiere...|Atualizando...|Обновление...|正在刷新...
+No disk selected|Ningún disco seleccionado|Aucun disque sélectionné|Kein Datenträger ausgewählt|Nenhum disco selecionado|Диск не выбран|未选择磁盘
+1. PICK A DISK|1. ELIGE UN DISCO|1. CHOISISSEZ UN DISQUE|1. DATENTRÄGER WÄHLEN|1. ESCOLHA UM DISCO|1. ВЫБЕРИТЕ ДИСК|1. 选择磁盘
+2. PICK A PARTITION (needed for step 7)|2. ELIGE UNA PARTICIÓN (necesaria para el paso 7)|2. CHOISISSEZ UNE PARTITION (requis pour l'étape 7)|2. PARTITION WÄHLEN (nötig für Schritt 7)|2. ESCOLHA UMA PARTIÇÃO (necessária para o passo 7)|2. ВЫБЕРИТЕ РАЗДЕЛ (нужно для шага 7)|2. 选择分区（第 7 步需要）
+3. OPTIONS|3. OPCIONES|3. OPTIONS|3. OPTIONEN|3. OPÇÕES|3. ПАРАМЕТРЫ|3. 选项
+4. INFORMATION|4. INFORMACIÓN|4. INFORMATIONS|4. INFORMATIONEN|4. INFORMAÇÕES|4. ИНФОРМАЦИЯ|4. 信息
+5. DISK (pick a type, then press the button)|5. DISCO (elige un tipo y pulsa el botón)|5. DISQUE (choisissez un type, puis appuyez sur le bouton)|5. DATENTRÄGER (Typ wählen, dann Schaltfläche drücken)|5. DISCO (escolha um tipo e pressione o botão)|5. ДИСК (выберите тип и нажмите кнопку)|5. 磁盘（选择类型，然后点击按钮）
+6. CREATE PARTITION|6. CREAR PARTICIÓN|6. CRÉER UNE PARTITION|6. PARTITION ERSTELLEN|6. CRIAR PARTIÇÃO|6. СОЗДАТЬ РАЗДЕЛ|6. 创建分区
+7. SELECTED PARTITION (uses the partition from step 2)|7. PARTICIÓN SELECCIONADA (usa la partición del paso 2)|7. PARTITION SÉLECTIONNÉE (utilise la partition de l'étape 2)|7. GEWÄHLTE PARTITION (verwendet die Partition aus Schritt 2)|7. PARTIÇÃO SELECIONADA (usa a partição do passo 2)|7. ВЫБРАННЫЙ РАЗДЕЛ (использует раздел из шага 2)|7. 所选分区（使用第 2 步选择的分区）
+OUTPUT LOG|REGISTRO DE SALIDA|JOURNAL DE SORTIE|AUSGABEPROTOKOLL|REGISTRO DE SAÍDA|ЖУРНАЛ ВЫВОДА|输出日志
+CUSTOM DISKPART SCRIPT (one command per line)|SCRIPT DISKPART PERSONALIZADO (un comando por línea)|SCRIPT DISKPART PERSONNALISÉ (une commande par ligne)|EIGENES DISKPART-SKRIPT (ein Befehl pro Zeile)|SCRIPT DISKPART PERSONALIZADO (um comando por linha)|СВОЙ СКРИПТ DISKPART (одна команда в строке)|自定义 DISKPART 脚本（每行一条命令）
+Run custom script|Ejecutar script|Exécuter le script|Skript ausführen|Executar script|Запустить скрипт|运行自定义脚本
+Clear log|Borrar registro|Effacer le journal|Protokoll leeren|Limpar registro|Очистить журнал|清除日志
+Save log|Guardar registro|Enregistrer le journal|Protokoll speichern|Salvar registro|Сохранить журнал|保存日志
+Cancel|Cancelar|Annuler|Abbrechen|Cancelar|Отмена|取消
+Proceed|Continuar|Continuer|Fortfahren|Continuar|Продолжить|继续
+OK|Aceptar|OK|OK|OK|ОК|确定
+Yes|Sí|Oui|Ja|Sim|Да|是
+No|No|Non|Nein|Não|Нет|否
+FILE SYSTEM|SISTEMA DE ARCHIVOS|SYSTÈME DE FICHIERS|DATEISYSTEM|SISTEMA DE ARQUIVOS|ФАЙЛОВАЯ СИСТЕМА|文件系统
+FORMAT MODE|MODO DE FORMATO|MODE DE FORMATAGE|FORMATIERUNGSART|MODO DE FORMATAÇÃO|РЕЖИМ ФОРМАТИРОВАНИЯ|格式化方式
+PARTITION STYLE (used by Wipe + setup)|ESTILO DE PARTICIÓN (para Borrar + configurar)|STYLE DE PARTITION (pour Effacer + configurer)|PARTITIONSSTIL (für Löschen + Einrichten)|ESTILO DE PARTIÇÃO (para Apagar + configurar)|СТИЛЬ РАЗДЕЛОВ (для Стереть + настроить)|分区样式（用于清除并设置）
+SIZE (used by create, extend, shrink)|TAMAÑO (para crear, extender, reducir)|TAILLE (pour créer, étendre, réduire)|GRÖSSE (für Erstellen, Erweitern, Verkleinern)|TAMANHO (para criar, estender, reduzir)|РАЗМЕР (для создания, расширения, сжатия)|大小（用于创建、扩展、压缩）
+LABEL|ETIQUETA|ÉTIQUETTE|BEZEICHNUNG|RÓTULO|МЕТКА|卷标
+DRIVE LETTER|LETRA DE UNIDAD|LETTRE DE LECTEUR|LAUFWERKSBUCHSTABE|LETRA DA UNIDADE|БУКВА ДИСКА|驱动器号
+AFTER CREATING A PARTITION|DESPUÉS DE CREAR UNA PARTICIÓN|APRÈS LA CRÉATION D'UNE PARTITION|NACH DEM ERSTELLEN EINER PARTITION|DEPOIS DE CRIAR UMA PARTIÇÃO|ПОСЛЕ СОЗДАНИЯ РАЗДЕЛА|创建分区之后
+Quick format|Formato rápido|Formatage rapide|Schnellformatierung|Formatação rápida|Быстрое форматирование|快速格式化
+Full format|Formato completo|Formatage complet|Vollständige Formatierung|Formatação completa|Полное форматирование|完全格式化
+All free space|Todo el espacio libre|Tout l'espace libre|Gesamter freier Platz|Todo o espaço livre|Всё свободное место|全部可用空间
+No label|Sin etiqueta|Sans étiquette|Keine Bezeichnung|Sem rótulo|Без метки|无卷标
+Data|Datos|Données|Daten|Dados|Данные|数据
+Backup|Copia de seguridad|Sauvegarde|Sicherung|Backup|Резерв|备份
+Media|Multimedia|Médias|Medien|Mídia|Медиа|媒体
+Games|Juegos|Jeux|Spiele|Jogos|Игры|游戏
+Storage|Almacenamiento|Stockage|Speicher|Armazenamento|Хранилище|存储
+Work|Trabajo|Travail|Arbeit|Trabalho|Работа|工作
+Auto|Auto|Auto|Auto|Auto|Авто|自动
+Just create it|Solo crear|Créer seulement|Nur erstellen|Apenas criar|Только создать|仅创建
+Also format + assign letter|Formatear y asignar letra|Formater + attribuer une lettre|Auch formatieren + Buchstabe zuweisen|Formatar e atribuir letra|Ещё форматировать и назначить букву|同时格式化并分配盘符
+Volumes|Volúmenes|Volumes|Volumes|Volumes|Тома|卷
+Partitions|Particiones|Partitions|Partitionen|Partições|Разделы|分区
+Disk detail|Detalle del disco|Détails du disque|Datenträgerdetails|Detalhes do disco|Сведения о диске|磁盘详情
+Partition detail|Detalle de la partición|Détails de la partition|Partitionsdetails|Detalhes da partição|Сведения о разделе|分区详情
+Volume detail|Detalle del volumen|Détails du volume|Volumedetails|Detalhes do volume|Сведения о томе|卷详情
+Disk attributes|Atributos del disco|Attributs du disque|Datenträgerattribute|Atributos do disco|Атрибуты диска|磁盘属性
+Volume attributes|Atributos del volumen|Attributs du volume|Volumeattribute|Atributos do volume|Атрибуты тома|卷属性
+Rescan|Volver a examinar|Réanalyser|Neu einlesen|Reanalisar|Повторное сканирование|重新扫描
+Quick clean|Limpieza rápida|Nettoyage rapide|Schnelle Bereinigung|Limpeza rápida|Быстрая очистка|快速清除
+Force clean|Limpieza forzada|Nettoyage forcé|Erzwungene Bereinigung|Limpeza forçada|Принудительная очистка|强制清除
+Full clean (zero-fill, very slow)|Limpieza completa (rellena con ceros, muy lenta)|Nettoyage complet (remplissage par zéros, très lent)|Vollständige Bereinigung (mit Nullen füllen, sehr langsam)|Limpeza completa (preenche com zeros, muito lenta)|Полная очистка (запись нулей, очень медленно)|完全清除（写零，非常慢）
+Online|En línea|En ligne|Online|Online|В сети|联机
+Offline|Sin conexión|Hors ligne|Offline|Offline|Не в сети|脱机
+Read-only|Solo lectura|Lecture seule|Schreibgeschützt|Somente leitura|Только чтение|只读
+Writable|Escribible|Modifiable|Beschreibbar|Gravável|Доступен для записи|可写
+Primary|Primaria|Principale|Primär|Primária|Основной|主分区
+Extended|Extendida|Étendue|Erweitert|Estendida|Расширенный|扩展分区
+Logical|Lógica|Logique|Logisch|Lógica|Логический|逻辑分区
+Assign|Asignar|Attribuer|Zuweisen|Atribuir|Назначить|分配
+Remove|Quitar|Retirer|Entfernen|Remover|Убрать|移除
+Extend|Extender|Étendre|Erweitern|Estender|Расширить|扩展
+Shrink|Reducir|Réduire|Verkleinern|Reduzir|Сжать|压缩
+Read-only on|Solo lectura: sí|Lecture seule : oui|Schreibschutz an|Somente leitura: ligado|Только чтение: вкл|只读：开
+Read-only off|Solo lectura: no|Lecture seule : non|Schreibschutz aus|Somente leitura: desligado|Только чтение: выкл|只读：关
+Hidden on|Oculto: sí|Masqué : oui|Ausgeblendet an|Oculto: ligado|Скрыт: вкл|隐藏：开
+Hidden off|Oculto: no|Masqué : non|Ausgeblendet aus|Oculto: desligado|Скрыт: выкл|隐藏：关
+Active (MBR)|Activa (MBR)|Active (MBR)|Aktiv (MBR)|Ativa (MBR)|Активный (MBR)|活动（MBR）
+Inactive (MBR)|Inactiva (MBR)|Inactive (MBR)|Inaktiv (MBR)|Inativa (MBR)|Неактивный (MBR)|非活动（MBR）
+Volume|Volumen|Volume|Volume|Volume|Том|卷
+Partition|Partición|Partition|Partition|Partição|Раздел|分区
+Partition (override)|Partición (forzar)|Partition (forcer)|Partition (erzwingen)|Partição (forçar)|Раздел (принудительно)|分区（强制）
+SHOW|MOSTRAR|AFFICHER|ANZEIGEN|MOSTRAR|ПОКАЗАТЬ|显示
+Show|Mostrar|Afficher|Anzeigen|Mostrar|Показать|显示
+CLEAN (works on BitLocker and old Windows disks)|LIMPIAR (funciona con BitLocker y discos Windows antiguos)|NETTOYER (fonctionne avec BitLocker et d'anciens disques Windows)|BEREINIGEN (funktioniert mit BitLocker und alten Windows-Datenträgern)|LIMPAR (funciona com BitLocker e discos Windows antigos)|ОЧИСТКА (работает с BitLocker и старыми дисками Windows)|清除（适用于 BitLocker 和旧的 Windows 磁盘）
+Clean disk|Limpiar disco|Nettoyer le disque|Datenträger bereinigen|Limpar disco|Очистить диск|清除磁盘
+CONVERT (disk must be empty)|CONVERTIR (el disco debe estar vacío)|CONVERTIR (le disque doit être vide)|KONVERTIEREN (Datenträger muss leer sein)|CONVERTER (o disco deve estar vazio)|ПРЕОБРАЗОВАНИЕ (диск должен быть пустым)|转换（磁盘必须为空）
+Convert disk|Convertir disco|Convertir le disque|Datenträger konvertieren|Converter disco|Преобразовать диск|转换磁盘
+DISK STATE|ESTADO DEL DISCO|ÉTAT DU DISQUE|DATENTRÄGERSTATUS|ESTADO DO DISCO|СОСТОЯНИЕ ДИСКА|磁盘状态
+Apply|Aplicar|Appliquer|Anwenden|Aplicar|Применить|应用
+WIPE + SETUP (force clean, convert, one partition, format, letter)|BORRAR + CONFIGURAR (limpieza forzada, convertir, una partición, formatear, letra)|EFFACER + CONFIGURER (nettoyage forcé, conversion, une partition, formatage, lettre)|LÖSCHEN + EINRICHTEN (erzwungene Bereinigung, konvertieren, eine Partition, formatieren, Buchstabe)|APAGAR + CONFIGURAR (limpeza forçada, converter, uma partição, formatar, letra)|СТЕРЕТЬ + НАСТРОИТЬ (принудительная очистка, преобразование, один раздел, форматирование, буква)|清除并设置（强制清除、转换、一个分区、格式化、盘符）
+Wipe + setup|Borrar + configurar|Effacer + configurer|Löschen + einrichten|Apagar + configurar|Стереть + настроить|清除并设置
+TYPE (size comes from Options)|TIPO (el tamaño viene de Opciones)|TYPE (la taille vient des Options)|TYP (Größe stammt aus den Optionen)|TIPO (o tamanho vem das Opções)|ТИП (размер берётся из параметров)|类型（大小来自选项）
+Create|Crear|Créer|Erstellen|Criar|Создать|创建
+FORMAT (file system, mode and label come from Options)|FORMATEAR (sistema de archivos, modo y etiqueta vienen de Opciones)|FORMATER (système de fichiers, mode et étiquette viennent des Options)|FORMATIEREN (Dateisystem, Art und Bezeichnung stammen aus den Optionen)|FORMATAR (sistema de arquivos, modo e rótulo vêm das Opções)|ФОРМАТИРОВАНИЕ (файловая система, режим и метка берутся из параметров)|格式化（文件系统、方式和卷标来自选项）
+Format|Formatear|Formater|Formatieren|Formatar|Форматировать|格式化
+RESIZE (amount comes from the Size option)|CAMBIAR TAMAÑO (la cantidad viene de la opción Tamaño)|REDIMENSIONNER (la valeur vient de l'option Taille)|GRÖSSE ÄNDERN (Betrag stammt aus der Option Größe)|REDIMENSIONAR (a quantidade vem da opção Tamanho)|ИЗМЕНЕНИЕ РАЗМЕРА (значение берётся из параметра «Размер»)|调整大小（数量来自“大小”选项）
+Resize|Cambiar tamaño|Redimensionner|Größe ändern|Redimensionar|Изменить размер|调整大小
+FLAGS|ATRIBUTOS|INDICATEURS|KENNZEICHEN|ATRIBUTOS|ФЛАГИ|标志
+DELETE|ELIMINAR|SUPPRIMER|LÖSCHEN|EXCLUIR|УДАЛЕНИЕ|删除
+Delete|Eliminar|Supprimer|Löschen|Excluir|Удалить|删除
+DISK|DISCO|DISQUE|DATENTRÄGER|DISCO|ДИСК|磁盘
+Disk|Disco|Disque|Datenträger|Disco|Диск|磁盘
+PARTITION|PARTICIÓN|PARTITION|PARTITION|PARTIÇÃO|РАЗДЕЛ|分区
+Selected:|Seleccionado:|Sélection :|Ausgewählt:|Selecionado:|Выбрано:|已选择：
+(Windows disk, destructive actions locked)|(disco de Windows, acciones destructivas bloqueadas)|(disque Windows, actions destructrices verrouillées)|(Windows-Datenträger, zerstörende Aktionen gesperrt)|(disco do Windows, ações destrutivas bloqueadas)|(диск Windows, опасные действия заблокированы)|（Windows 磁盘，破坏性操作已锁定）
+No partitions|Sin particiones|Aucune partition|Keine Partitionen|Sem partições|Нет разделов|无分区
+1 partition|1 partición|1 partition|1 Partition|1 partição|1 раздел|1 个分区
+{0} partitions|{0} particiones|{0} partitions|{0} Partitionen|{0} partições|Разделов: {0}|{0} 个分区
+WORKING... (see its chip above)|TRABAJANDO... (ver su etiqueta arriba)|EN COURS... (voir sa pastille ci-dessus)|ARBEITET... (siehe Auftragsfeld oben)|TRABALHANDO... (veja a etiqueta acima)|РАБОТАЕТ... (см. плашку выше)|处理中...（见上方任务标签）
+WINDOWS DISK - LOCKED|DISCO DE WINDOWS - BLOQUEADO|DISQUE WINDOWS - VERROUILLÉ|WINDOWS-DATENTRÄGER - GESPERRT|DISCO DO WINDOWS - BLOQUEADO|ДИСК WINDOWS — ЗАБЛОКИРОВАН|WINDOWS 磁盘 - 已锁定
+ONE DRIVE - {0} DISKS (same USB hardware)|UNA UNIDAD - {0} DISCOS (mismo hardware USB)|UN LECTEUR - {0} DISQUES (même matériel USB)|EIN LAUFWERK - {0} DATENTRÄGER (gleiche USB-Hardware)|UMA UNIDADE - {0} DISCOS (mesmo hardware USB)|ОДНО УСТРОЙСТВО — ДИСКОВ: {0} (одно USB-устройство)|一个设备 - {0} 个磁盘（同一 USB 硬件）
+Loading disks...|Cargando discos...|Chargement des disques...|Datenträger werden geladen...|Carregando discos...|Загрузка дисков...|正在加载磁盘...
+No disks loaded yet. Press Refresh disks. If it stays empty, Windows storage may be busy (check Task Manager for diskpart.exe).|Aún no hay discos cargados. Pulsa Actualizar discos. Si sigue vacío, el almacenamiento de Windows puede estar ocupado (busca diskpart.exe en el Administrador de tareas).|Aucun disque chargé. Appuyez sur Actualiser les disques. Si c'est toujours vide, le stockage Windows est peut-être occupé (cherchez diskpart.exe dans le Gestionnaire des tâches).|Noch keine Datenträger geladen. Auf „Datenträger aktualisieren“ klicken. Bleibt es leer, ist der Windows-Speicher evtl. beschäftigt (diskpart.exe im Task-Manager suchen).|Nenhum disco carregado. Pressione Atualizar discos. Se continuar vazio, o armazenamento do Windows pode estar ocupado (procure diskpart.exe no Gerenciador de Tarefas).|Диски ещё не загружены. Нажмите «Обновить диски». Если пусто, хранилище Windows может быть занято (найдите diskpart.exe в диспетчере задач).|尚未加载磁盘。请点击“刷新磁盘”。如果仍为空，可能是 Windows 存储正忙（请在任务管理器中查找 diskpart.exe）。
+Select a disk to see its partitions.|Selecciona un disco para ver sus particiones.|Sélectionnez un disque pour voir ses partitions.|Datenträger wählen, um seine Partitionen zu sehen.|Selecione um disco para ver suas partições.|Выберите диск, чтобы увидеть его разделы.|选择磁盘以查看其分区。
+No partitions found on this disk (blank, unallocated, or unreadable).|No se encontraron particiones en este disco (vacío, sin asignar o ilegible).|Aucune partition trouvée sur ce disque (vide, non alloué ou illisible).|Keine Partitionen auf diesem Datenträger gefunden (leer, nicht zugeordnet oder nicht lesbar).|Nenhuma partição encontrada neste disco (vazio, não alocado ou ilegível).|На этом диске разделы не найдены (пустой, не размечен или не читается).|此磁盘上未找到分区（空白、未分配或无法读取）。
+Unallocated space|Espacio sin asignar|Espace non alloué|Nicht zugeordneter Speicher|Espaço não alocado|Нераспределённое место|未分配空间
+All disks|Todos los discos|Tous les disques|Alle Datenträger|Todos os discos|Все диски|所有磁盘
+Stop|Detener|Arrêter|Stopp|Parar|Стоп|停止
+Target:|Destino:|Cible :|Ziel:|Alvo:|Цель:|目标：
+This can permanently destroy data and cannot be undone.|Esto puede destruir datos de forma permanente y no se puede deshacer.|Cela peut détruire définitivement des données et est irréversible.|Dies kann Daten dauerhaft zerstören und lässt sich nicht rückgängig machen.|Isso pode destruir dados permanentemente e não pode ser desfeito.|Это может безвозвратно уничтожить данные, отменить действие нельзя.|这可能会永久销毁数据，且无法撤销。
+Type {0} to confirm:|Escribe {0} para confirmar:|Tapez {0} pour confirmer :|Zum Bestätigen {0} eingeben:|Digite {0} para confirmar:|Введите {0} для подтверждения:|输入 {0} 以确认：
+SLOW: this writes to every sector and can take many minutes to hours on a big disk. It runs in the background and you can press Stop on its chip.|LENTO: escribe en todos los sectores y puede tardar de minutos a horas en un disco grande. Se ejecuta en segundo plano y puedes pulsar Detener en su etiqueta.|LENT : cela écrit sur chaque secteur et peut durer de plusieurs minutes à des heures sur un gros disque. Cela s'exécute en arrière-plan et vous pouvez appuyer sur Arrêter sur sa pastille.|LANGSAM: Es wird jeder Sektor beschrieben, was bei großen Datenträgern Minuten bis Stunden dauern kann. Es läuft im Hintergrund; Sie können im zugehörigen Feld auf Stopp klicken.|LENTO: grava em todos os setores e pode levar de minutos a horas em um disco grande. Roda em segundo plano e você pode pressionar Parar na etiqueta.|МЕДЛЕННО: запись идёт в каждый сектор, на большом диске это занимает от минут до часов. Работает в фоне, можно нажать «Стоп» на плашке задачи.|较慢：将写入每个扇区，大容量磁盘可能需要数分钟到数小时。它在后台运行，可在任务标签上点击“停止”。
+A job is already working on that disk (or on everything). Wait for it to finish, or press Stop on its chip at the top. Different disks can run at the same time.|Ya hay una tarea trabajando en ese disco (o en todo). Espera a que termine o pulsa Detener en su etiqueta de arriba. Discos distintos pueden trabajar a la vez.|Une tâche travaille déjà sur ce disque (ou sur tout). Attendez qu'elle se termine ou appuyez sur Arrêter sur sa pastille en haut. Des disques différents peuvent travailler en même temps.|Auf diesem Datenträger (oder allen) läuft bereits ein Auftrag. Warten Sie, bis er fertig ist, oder klicken Sie oben im Feld auf Stopp. Verschiedene Datenträger können gleichzeitig laufen.|Já há uma tarefa trabalhando nesse disco (ou em tudo). Aguarde terminar ou pressione Parar na etiqueta acima. Discos diferentes podem rodar ao mesmo tempo.|С этим диском (или со всеми) уже работает задача. Дождитесь её окончания или нажмите «Стоп» на плашке сверху. Разные диски можно обрабатывать одновременно.|该磁盘（或所有磁盘）上已有任务在运行。请等待其完成，或在顶部任务标签上点击“停止”。不同的磁盘可以同时运行任务。
+Click a disk card first.|Primero haz clic en una tarjeta de disco.|Cliquez d'abord sur une carte de disque.|Klicken Sie zuerst auf eine Datenträgerkarte.|Clique primeiro em um cartão de disco.|Сначала щёлкните карточку диска.|请先点击一个磁盘卡片。
+Disk {0} was not found. Press Refresh disks.|No se encontró el disco {0}. Pulsa Actualizar discos.|Disque {0} introuvable. Appuyez sur Actualiser les disques.|Datenträger {0} wurde nicht gefunden. Klicken Sie auf Datenträger aktualisieren.|O disco {0} não foi encontrado. Pressione Atualizar discos.|Диск {0} не найден. Нажмите «Обновить диски».|未找到磁盘 {0}。请点击“刷新磁盘”。
+Click a partition first (step 2).|Primero haz clic en una partición (paso 2).|Cliquez d'abord sur une partition (étape 2).|Klicken Sie zuerst auf eine Partition (Schritt 2).|Clique primeiro em uma partição (passo 2).|Сначала выберите раздел (шаг 2).|请先点击一个分区（第 2 步）。
+That partition no longer exists. Pick another one.|Esa partición ya no existe. Elige otra.|Cette partition n'existe plus. Choisissez-en une autre.|Diese Partition existiert nicht mehr. Wählen Sie eine andere.|Essa partição não existe mais. Escolha outra.|Этого раздела больше нет. Выберите другой.|该分区已不存在。请选择其他分区。
+Disk {0} is the disk Windows is running from. Destructive actions on it are blocked.|El disco {0} es el disco desde el que se ejecuta Windows. Las acciones destructivas están bloqueadas.|Le disque {0} est celui sur lequel Windows s'exécute. Les actions destructrices sont bloquées.|Datenträger {0} ist der Datenträger, von dem Windows läuft. Zerstörende Aktionen sind gesperrt.|O disco {0} é o disco em que o Windows está rodando. Ações destrutivas estão bloqueadas.|Диск {0} — это диск, с которого запущена Windows. Опасные действия на нём заблокированы.|磁盘 {0} 是当前运行 Windows 的磁盘，已阻止对其进行破坏性操作。
+Still working out which disk Windows runs from. Wait a moment, press Refresh disks, then try again.|Aún se está detectando el disco de Windows. Espera un momento, pulsa Actualizar discos e inténtalo de nuevo.|Détection du disque Windows en cours. Patientez, appuyez sur Actualiser les disques, puis réessayez.|Es wird noch ermittelt, von welchem Datenträger Windows läuft. Kurz warten, Datenträger aktualisieren und erneut versuchen.|Ainda detectando o disco do Windows. Aguarde, pressione Atualizar discos e tente de novo.|Ещё определяется, с какого диска запущена Windows. Подождите, нажмите «Обновить диски» и повторите.|仍在确定 Windows 所在的磁盘。请稍等，点击“刷新磁盘”后重试。
+{0}: is the Windows system drive. Destructive actions on it are blocked.|{0}: es la unidad del sistema Windows. Las acciones destructivas están bloqueadas.|{0}: est le lecteur système Windows. Les actions destructrices sont bloquées.|{0}: ist das Windows-Systemlaufwerk. Zerstörende Aktionen sind gesperrt.|{0}: é a unidade do sistema Windows. Ações destrutivas estão bloqueadas.|{0}: — системный диск Windows. Опасные действия на нём заблокированы.|{0}: 是 Windows 系统盘，已阻止对其进行破坏性操作。
+Pick an amount to shrink by in the SIZE options (not All free space).|Elige cuánto reducir en las opciones de TAMAÑO (no Todo el espacio libre).|Choisissez de combien réduire dans les options de TAILLE (pas Tout l'espace libre).|Wählen Sie bei GRÖSSE den Betrag zum Verkleinern (nicht Gesamter freier Platz).|Escolha quanto reduzir nas opções de TAMANHO (não Todo o espaço livre).|Выберите величину сжатия в параметре «Размер» (не «Всё свободное место»).|请在“大小”选项中选择要压缩的量（不能选“全部可用空间”）。
+This partition has no drive letter.|Esta partición no tiene letra de unidad.|Cette partition n'a pas de lettre de lecteur.|Diese Partition hat keinen Laufwerksbuchstaben.|Esta partição não tem letra de unidade.|У этого раздела нет буквы диска.|此分区没有驱动器号。
+Format + letter only applies to Primary or Logical partitions.|Formatear + letra solo se aplica a particiones primarias o lógicas.|Formater + lettre ne s'applique qu'aux partitions principales ou logiques.|Formatieren + Buchstabe gilt nur für primäre oder logische Partitionen.|Formatar + letra só se aplica a partições primárias ou lógicas.|Форматирование + буква применимы только к основным и логическим разделам.|“格式化并分配盘符”仅适用于主分区或逻辑分区。
+Type some DiskPart commands first.|Escribe primero algunos comandos de DiskPart.|Saisissez d'abord des commandes DiskPart.|Geben Sie zuerst DiskPart-Befehle ein.|Digite primeiro alguns comandos do DiskPart.|Сначала введите команды DiskPart.|请先输入一些 DiskPart 命令。
+Refresh is available once the running whole-system job (custom script or rescan) finishes.|Actualizar estará disponible cuando termine la tarea global en curso (script personalizado o reexaminar).|L'actualisation sera disponible quand la tâche globale en cours (script personnalisé ou réanalyse) sera terminée.|Aktualisieren ist möglich, sobald der laufende systemweite Auftrag (eigenes Skript oder Neu einlesen) beendet ist.|Atualizar estará disponível quando a tarefa global em andamento (script personalizado ou reanálise) terminar.|Обновление будет доступно после завершения текущей глобальной задачи (свой скрипт или повторное сканирование).|正在运行的全局任务（自定义脚本或重新扫描）完成后才能刷新。
+Stop job|Detener tarea|Arrêter la tâche|Auftrag stoppen|Parar tarefa|Остановить задачу|停止任务
+Stop job #{0} ({1})?|¿Detener la tarea #{0} ({1})?|Arrêter la tâche #{0} ({1}) ?|Auftrag #{0} ({1}) stoppen?|Parar a tarefa #{0} ({1})?|Остановить задачу #{0} ({1})?|停止任务 #{0}（{1}）？
+Stopping in the middle of Clean All or a format leaves the disk partly written. You can run a Quick clean afterwards to reset it.|Detener a mitad de una limpieza completa o de un formato deja el disco escrito a medias. Después puedes hacer una limpieza rápida para restablecerlo.|Arrêter en plein nettoyage complet ou formatage laisse le disque partiellement écrit. Vous pourrez ensuite faire un nettoyage rapide pour le réinitialiser.|Ein Abbruch mitten in einer vollständigen Bereinigung oder Formatierung hinterlässt einen teilweise beschriebenen Datenträger. Danach können Sie eine schnelle Bereinigung ausführen.|Parar no meio de uma limpeza completa ou formatação deixa o disco parcialmente gravado. Depois você pode fazer uma limpeza rápida para redefini-lo.|Остановка посреди полной очистки или форматирования оставит диск частично записанным. Потом можно выполнить быструю очистку, чтобы сбросить его.|在完全清除或格式化中途停止会使磁盘处于部分写入状态。之后可运行“快速清除”来重置。
+DiskPart is still working on {0} job(s). If you close now they keep running in the background until they finish.|DiskPart sigue trabajando en {0} tarea(s). Si cierras ahora, seguirán ejecutándose en segundo plano hasta terminar.|DiskPart travaille encore sur {0} tâche(s). Si vous fermez maintenant, elles continueront en arrière-plan jusqu'à la fin.|DiskPart arbeitet noch an {0} Auftrag/Aufträgen. Wenn Sie jetzt schließen, laufen sie im Hintergrund weiter, bis sie fertig sind.|O DiskPart ainda está trabalhando em {0} tarefa(s). Se fechar agora, elas continuarão em segundo plano até terminar.|DiskPart всё ещё выполняет задач: {0}. Если закрыть сейчас, они продолжат работать в фоне до завершения.|DiskPart 仍在处理 {0} 个任务。现在关闭的话，它们会在后台继续运行直到完成。
+Close anyway?|¿Cerrar de todos modos?|Fermer quand même ?|Trotzdem schließen?|Fechar mesmo assim?|Всё равно закрыть?|仍要关闭吗？
+Custom DiskPart commands. They may modify or erase disks. This blocks other jobs while it runs.|Comandos DiskPart personalizados. Pueden modificar o borrar discos. Bloquea otras tareas mientras se ejecuta.|Commandes DiskPart personnalisées. Elles peuvent modifier ou effacer des disques. Cela bloque les autres tâches pendant l'exécution.|Eigene DiskPart-Befehle. Sie können Datenträger ändern oder löschen. Blockiert andere Aufträge, solange es läuft.|Comandos DiskPart personalizados. Podem modificar ou apagar discos. Bloqueia outras tarefas enquanto roda.|Свои команды DiskPart. Они могут изменить или стереть диски. Пока выполняется, другие задачи блокируются.|自定义 DiskPart 命令。它们可能修改或清除磁盘。运行期间会阻止其他任务。
+Custom script|Script personalizado|Script personnalisé|Eigenes Skript|Script personalizado|Свой скрипт|自定义脚本
+CLEAN: removes all partitions and volumes|LIMPIAR: elimina todas las particiones y volúmenes|NETTOYER : supprime toutes les partitions et tous les volumes|BEREINIGEN: entfernt alle Partitionen und Volumes|LIMPAR: remove todas as partições e volumes|ОЧИСТКА: удаляет все разделы и тома|清除：删除所有分区和卷
+FORCE CLEAN: bring online, clear read-only, then clean|LIMPIEZA FORZADA: poner en línea, quitar solo lectura y limpiar|NETTOYAGE FORCÉ : mettre en ligne, retirer la lecture seule, puis nettoyer|ERZWUNGENE BEREINIGUNG: online schalten, Schreibschutz entfernen, dann bereinigen|LIMPEZA FORÇADA: colocar online, remover somente leitura e limpar|ПРИНУДИТЕЛЬНАЯ ОЧИСТКА: включить, снять «только чтение», затем очистить|强制清除：联机、取消只读，然后清除
+CLEAN ALL: zero-fills every sector of the disk|LIMPIEZA COMPLETA: rellena con ceros todos los sectores del disco|NETTOYAGE COMPLET : remplit de zéros chaque secteur du disque|VOLLSTÄNDIGE BEREINIGUNG: füllt jeden Sektor des Datenträgers mit Nullen|LIMPEZA COMPLETA: preenche com zeros todos os setores do disco|ПОЛНАЯ ОЧИСТКА: записывает нули в каждый сектор диска|完全清除：向磁盘每个扇区写零
+WIPE disk: clean, convert, create 1 partition, format|BORRAR disco: limpiar, convertir, crear 1 partición, formatear|EFFACER le disque : nettoyer, convertir, créer 1 partition, formater|Datenträger LÖSCHEN: bereinigen, konvertieren, 1 Partition erstellen, formatieren|APAGAR disco: limpar, converter, criar 1 partição, formatar|СТЕРЕТЬ диск: очистить, преобразовать, создать 1 раздел, форматировать|清除磁盘：清除、转换、创建 1 个分区、格式化
+FORMAT partition (erases data)|FORMATEAR partición (borra los datos)|FORMATER la partition (efface les données)|Partition FORMATIEREN (löscht Daten)|FORMATAR partição (apaga os dados)|ФОРМАТИРОВАТЬ раздел (удаляет данные)|格式化分区（将删除数据）
+DELETE volume|ELIMINAR volumen|SUPPRIMER le volume|Volume LÖSCHEN|EXCLUIR volume|УДАЛИТЬ том|删除卷
+DELETE partition|ELIMINAR partición|SUPPRIMER la partition|Partition LÖSCHEN|EXCLUIR partição|УДАЛИТЬ раздел|删除分区
+DELETE protected partition (override)|ELIMINAR partición protegida (forzar)|SUPPRIMER la partition protégée (forcer)|Geschützte Partition LÖSCHEN (erzwingen)|EXCLUIR partição protegida (forçar)|УДАЛИТЬ защищённый раздел (принудительно)|删除受保护的分区（强制）
+Convert disk to {0}|Convertir disco a {0}|Convertir le disque en {0}|Datenträger in {0} konvertieren|Converter disco para {0}|Преобразовать диск в {0}|将磁盘转换为 {0}
+Removable-only mode: {0}|Modo solo extraíble: {0}|Mode supports amovibles uniquement : {0}|Nur-Wechseldatenträger-Modus: {0}|Modo somente removíveis: {0}|Режим только съёмных дисков: {0}|仅限可移动磁盘模式：{0}
+ON|SÍ|OUI|AN|LIGADO|ВКЛ|开
+OFF|NO|NON|AUS|DESLIGADO|ВЫКЛ|关
+Make bootable USB from ISO...|Crear USB de arranque desde ISO...|Créer une clé USB bootable depuis un ISO...|Bootfähigen USB-Stick aus ISO erstellen...|Criar USB inicializável a partir de ISO...|Создать загрузочную флешку из ISO...|从 ISO 制作可启动 U 盘...
+Clean up the C: drive...|Limpiar la unidad C:...|Nettoyer le lecteur C:...|Laufwerk C: bereinigen...|Limpar a unidade C:...|Очистить диск C:...|清理 C: 盘...
+Add to Start menu|Añadir al menú Inicio|Ajouter au menu Démarrer|Zum Startmenü hinzufügen|Adicionar ao menu Iniciar|Добавить в меню «Пуск»|添加到“开始”菜单
+Update Start menu entry|Actualizar entrada del menú Inicio|Mettre à jour l'entrée du menu Démarrer|Startmenü-Eintrag aktualisieren|Atualizar entrada do menu Iniciar|Обновить запись в меню «Пуск»|更新“开始”菜单项
+Remove from Start menu|Quitar del menú Inicio|Retirer du menu Démarrer|Aus dem Startmenü entfernen|Remover do menu Iniciar|Убрать из меню «Пуск»|从“开始”菜单移除
+About DiskPart Studio|Acerca de DiskPart Studio|À propos de DiskPart Studio|Über DiskPart Studio|Sobre o DiskPart Studio|О программе DiskPart Studio|关于 DiskPart Studio
+Removable-only mode is on, so this disk is locked. Turn it off in the menu (three dots) to change it.|El modo solo extraíble está activado, así que este disco está bloqueado. Desactívalo en el menú (tres puntos) para modificarlo.|Le mode supports amovibles uniquement est activé : ce disque est verrouillé. Désactivez-le dans le menu (trois points) pour le modifier.|Der Nur-Wechseldatenträger-Modus ist aktiv, daher ist dieser Datenträger gesperrt. Im Menü (drei Punkte) ausschalten, um ihn zu ändern.|O modo somente removíveis está ativo, então este disco está bloqueado. Desative no menu (três pontos) para alterá-lo.|Включён режим только съёмных дисков, поэтому этот диск заблокирован. Выключите его в меню (три точки), чтобы изменить диск.|已开启“仅限可移动磁盘”模式，因此此磁盘已锁定。请在菜单（三个点）中关闭该模式后再修改。
+LOCKED - removable-only mode|BLOQUEADO - modo solo extraíble|VERROUILLÉ - mode amovibles uniquement|GESPERRT - Nur-Wechseldatenträger-Modus|BLOQUEADO - modo somente removíveis|ЗАБЛОКИРОВАН — режим съёмных дисков|已锁定 - 仅限可移动磁盘模式
+Add to Start menu?|¿Añadir al menú Inicio?|Ajouter au menu Démarrer ?|Zum Startmenü hinzufügen?|Adicionar ao menu Iniciar?|Добавить в меню «Пуск»?|添加到“开始”菜单？
+Add DiskPart Studio to the Start menu so you can find it by searching? This copies the app to your user folder. No admin rights needed.|¿Añadir DiskPart Studio al menú Inicio para encontrarlo al buscar? Se copia la aplicación a tu carpeta de usuario. No se necesitan permisos de administrador.|Ajouter DiskPart Studio au menu Démarrer pour le retrouver par la recherche ? L'application est copiée dans votre dossier utilisateur. Aucun droit administrateur requis.|DiskPart Studio zum Startmenü hinzufügen, damit es per Suche gefunden wird? Die App wird in Ihren Benutzerordner kopiert. Keine Administratorrechte nötig.|Adicionar o DiskPart Studio ao menu Iniciar para encontrá-lo pela pesquisa? O app é copiado para a sua pasta de usuário. Não precisa de permissão de administrador.|Добавить DiskPart Studio в меню «Пуск», чтобы находить его через поиск? Приложение будет скопировано в вашу пользовательскую папку. Права администратора не нужны.|将 DiskPart Studio 添加到“开始”菜单，以便通过搜索找到它？这会把应用复制到你的用户文件夹，无需管理员权限。
+Added. Search for DiskPart Studio in the Start menu. Right-click it there to pin it to the taskbar.|Añadido. Busca DiskPart Studio en el menú Inicio y haz clic derecho para anclarlo a la barra de tareas.|Ajouté. Recherchez DiskPart Studio dans le menu Démarrer et faites un clic droit pour l'épingler à la barre des tâches.|Hinzugefügt. Suchen Sie im Startmenü nach DiskPart Studio und pinnen Sie es per Rechtsklick an die Taskleiste.|Adicionado. Pesquise DiskPart Studio no menu Iniciar e clique com o botão direito para fixá-lo na barra de tarefas.|Добавлено. Найдите DiskPart Studio в меню «Пуск» и закрепите на панели задач через правый щелчок.|已添加。在“开始”菜单中搜索 DiskPart Studio，右键即可固定到任务栏。
+Removed from the Start menu.|Quitado del menú Inicio.|Retiré du menu Démarrer.|Aus dem Startmenü entfernt.|Removido do menu Iniciar.|Убрано из меню «Пуск».|已从“开始”菜单移除。
+Only USB disks can be used for a bootable drive.|Solo se pueden usar discos USB para una unidad de arranque.|Seuls les disques USB peuvent servir de lecteur bootable.|Für einen bootfähigen Datenträger sind nur USB-Datenträger zulässig.|Apenas discos USB podem ser usados como unidade inicializável.|Для загрузочного носителя подходят только USB-диски.|只有 USB 磁盘可以用来制作启动盘。
+Choose a Windows ISO file|Elige un archivo ISO de Windows|Choisissez un fichier ISO de Windows|Windows-ISO-Datei auswählen|Escolha um arquivo ISO do Windows|Выберите файл ISO Windows|选择 Windows ISO 文件
+MAKE BOOTABLE USB: erases the whole disk|CREAR USB DE ARRANQUE: borra todo el disco|CRÉER UNE CLÉ BOOTABLE : efface tout le disque|BOOTFÄHIGEN USB-STICK ERSTELLEN: löscht den ganzen Datenträger|CRIAR USB INICIALIZÁVEL: apaga o disco inteiro|СОЗДАТЬ ЗАГРУЗОЧНУЮ ФЛЕШКУ: стирает весь диск|制作启动盘：将清除整个磁盘
+ISO file:|Archivo ISO:|Fichier ISO :|ISO-Datei:|Arquivo ISO:|Файл ISO:|ISO 文件：
+Health|Estado|Santé|Zustand|Saúde|Состояние|健康
+Healthy|Correcto|Sain|Gesund|Saudável|Исправен|良好
+Warning|Advertencia|Avertissement|Warnung|Aviso|Предупреждение|警告
+Unhealthy|Dañado|Défaillant|Fehlerhaft|Com problemas|Неисправен|不良
+Unknown|Desconocido|Inconnu|Unbekannt|Desconhecido|Неизвестно|未知
+Disk health|Estado del disco|Santé du disque|Datenträgerzustand|Saúde do disco|Состояние диска|磁盘健康
+No health data for this disk yet (USB sticks and card readers often do not report it).|Aún no hay datos de estado de este disco (las memorias USB y lectores de tarjetas suelen no informarlo).|Pas encore de données de santé pour ce disque (les clés USB et lecteurs de cartes n'en fournissent souvent pas).|Für diesen Datenträger liegen noch keine Zustandsdaten vor (USB-Sticks und Kartenleser melden sie oft nicht).|Ainda não há dados de saúde deste disco (pendrives e leitores de cartão muitas vezes não informam).|Данных о состоянии этого диска пока нет (флешки и кардридеры часто их не сообщают).|暂无此磁盘的健康数据（U 盘和读卡器通常不提供）。
+Clean up the C: drive|Limpiar la unidad C:|Nettoyer le lecteur C:|Laufwerk C: bereinigen|Limpar a unidade C:|Очистка диска C:|清理 C: 盘
+Your temp files|Tus archivos temporales|Vos fichiers temporaires|Ihre temporären Dateien|Seus arquivos temporários|Ваши временные файлы|你的临时文件
+Windows temp files|Archivos temporales de Windows|Fichiers temporaires de Windows|Temporäre Windows-Dateien|Arquivos temporários do Windows|Временные файлы Windows|Windows 临时文件
+Recycle Bin|Papelera de reciclaje|Corbeille|Papierkorb|Lixeira|Корзина|回收站
+Windows Update download cache|Caché de descargas de Windows Update|Cache de téléchargement de Windows Update|Windows-Update-Downloadcache|Cache de downloads do Windows Update|Кэш загрузок Центра обновления Windows|Windows 更新下载缓存
+Thumbnail cache|Caché de miniaturas|Cache des miniatures|Miniaturansichten-Cache|Cache de miniaturas|Кэш эскизов|缩略图缓存
+Error reports|Informes de errores|Rapports d'erreurs|Fehlerberichte|Relatórios de erro|Отчёты об ошибках|错误报告
+Delivery Optimization cache|Caché de Optimización de entrega|Cache d'optimisation de la distribution|Übermittlungsoptimierungs-Cache|Cache da Otimização de Entrega|Кэш оптимизации доставки|传递优化缓存
+Old update files (DISM, slow)|Archivos de actualización antiguos (DISM, lento)|Anciens fichiers de mise à jour (DISM, lent)|Alte Updatedateien (DISM, langsam)|Arquivos de atualização antigos (DISM, lento)|Старые файлы обновлений (DISM, медленно)|旧的更新文件（DISM，较慢）
+Free space on C:|Espacio libre en C:|Espace libre sur C:|Freier Speicher auf C:|Espaço livre em C:|Свободно на C:|C: 盘可用空间
+Measuring...|Midiendo...|Mesure...|Wird gemessen...|Medindo...|Измерение...|正在测量...
+Clean selected|Limpiar selección|Nettoyer la sélection|Auswahl bereinigen|Limpar selecionados|Очистить выбранное|清理所选项
+Close|Cerrar|Fermer|Schließen|Fechar|Закрыть|关闭
+Pick at least one item.|Elige al menos un elemento.|Choisissez au moins un élément.|Wählen Sie mindestens ein Element.|Escolha pelo menos um item.|Выберите хотя бы один пункт.|请至少选择一项。
+Only temporary files and caches are removed. Your documents are never touched.|Solo se eliminan archivos temporales y cachés. Tus documentos nunca se tocan.|Seuls les fichiers temporaires et caches sont supprimés. Vos documents ne sont jamais touchés.|Es werden nur temporäre Dateien und Caches entfernt. Ihre Dokumente bleiben unberührt.|Apenas arquivos temporários e caches são removidos. Seus documentos nunca são tocados.|Удаляются только временные файлы и кэши. Ваши документы не затрагиваются.|仅删除临时文件和缓存，绝不会动你的文档。
+Clean up drive C|Limpiar la unidad C|Nettoyer le lecteur C|Laufwerk C bereinigen|Limpar a unidade C|Очистка диска C|清理 C 盘
+Copy log|Copiar registro|Copier le journal|Protokoll kopieren|Copiar registro|Копировать журнал|复制日志
+Copied!|¡Copiado!|Copié !|Kopiert!|Copiado!|Скопировано!|已复制！
